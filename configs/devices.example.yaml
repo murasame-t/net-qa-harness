@@ -1,0 +1,24 @@
+# Copy to configs/devices.yaml (gitignored) and inject secrets via environment variables.
+testbeds:
+  demo-mock:
+    description: "Hardware-free simulated router used in CI and local smoke tests"
+    transport: "mock_serial"
+    host: "127.0.0.1"
+    port: 0
+    baudrate: 115200
+    timeout_sec: 3.0
+    baseline:
+      min_mbps: 450.0
+      max_retransmits: 20
+
+  openwrt-qemu:
+    description: "Optional local OpenWrt x86_64 QEMU VM (no company hardware)"
+    transport: "ssh"
+    host: "127.0.0.1"
+    port: 2222
+    username_env: "OPENWRT_VM_USER"
+    password_env: "OPENWRT_VM_PASS"
+    timeout_sec: 5.0
+    baseline:
+      min_mbps: 300.0
+      max_retransmits: 50

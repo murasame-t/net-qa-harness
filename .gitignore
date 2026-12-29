@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Testing & QA artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+artifacts/
+allure-results/
+allure-report/
+
+# Local secrets & real device configs (never commit!)
+.env
+*.local.yaml
+configs/devices.yaml
+*.pcap
+*.pcapng
+*.bin
+*.img
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

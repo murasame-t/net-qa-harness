@@ -1,0 +1,5 @@
+[    0.000000] Linux version 6.1.0-demo (gcc 12.2.0) #1 SMP PREEMPT
+[    0.420000] NET: Registered PF_INET protocol family
+[    1.850000] br-lan: port 1(eth0) entered forwarding state
+[    3.120000] hostapd: wlan0: interface state ENABLED
+[    5.010000] demo-init: startup complete, all services healthy

@@ -1,0 +1,21 @@
+{
+  "start": {
+    "test_start": {
+      "protocol": "TCP",
+      "duration": 10
+    }
+  },
+  "end": {
+    "sum_sent": {
+      "seconds": 10.0,
+      "bytes": 680000000,
+      "bits_per_second": 544000000.0,
+      "retransmits": 4
+    },
+    "sum_received": {
+      "seconds": 10.0,
+      "bytes": 672500000,
+      "bits_per_second": 538000000.0
+    }
+  }
+}
