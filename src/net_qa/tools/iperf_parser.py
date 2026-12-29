@@ -59,8 +59,6 @@ def assert_throughput_baseline(
     if metrics.received_mbps < min_mbps:
         failures.append(f"received_mbps={metrics.received_mbps} < min_mbps={min_mbps}")
     if metrics.retransmits > max_retransmits:
-        failures.append(
-            f"retransmits={metrics.retransmits} > max_retransmits={max_retransmits}"
-        )
+        failures.append(f"retransmits={metrics.retransmits} > max_retransmits={max_retransmits}")
     if failures:
         raise BaselineAssertionError("Baseline check failed: " + "; ".join(failures))
